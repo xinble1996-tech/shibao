@@ -74,8 +74,8 @@ export default function TagTitle() {
       features: ["简短精炼", "实时热点", "病毒传播"],
     },
     {
-      id: "DHgate",
-      name: "DHgate",
+      id: "DHshorts",
+      name: "DHshorts",
       icon: "💼",
       color: "from-blue-700 to-blue-800",
       maxTitleLength: 120,

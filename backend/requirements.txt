@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+httpx
+# 若需本地whisper/asr、diffusers、torch等扩展可后续添加
